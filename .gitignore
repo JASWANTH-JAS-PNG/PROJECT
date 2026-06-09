@@ -1,0 +1,16 @@
+# Node / Composer
+node_modules/
+vendor/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Uploaded images
+/blog_app/uploads/
